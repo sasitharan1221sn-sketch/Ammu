@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Happy Birthday, My Dear Ammu ❤️</title>
+<style>
+*{box-sizing:border-box} 
+#lockscreen{position:fixed;inset:0;z-index:20;display:flex;align-items:center;justify-content:center;padding:22px;background:radial-gradient(ellipse at top,#54243b,#180f1b 60%,#09080d);text-align:center}
+.lock-card{width:min(440px,100%);padding:30px 24px;border:1px solid #e9c48c;border-radius:24px;background:#281724ee;box-shadow:0 0 45px #ff709955}
+.lock-card h2{margin:12px 0;color:#ffe0e9}.lock-card p{font:14px/1.6 Arial;color:#f3d5df}
+#passwordInput{width:100%;padding:14px;border-radius:12px;border:1px solid #d9a9bd;background:#fff8f0;color:#512d3a;font-size:20px;text-align:center;letter-spacing:6px;margin:12px 0}
+#errorMsg{min-height:20px;color:#ffb4c8;font:13px Arial}
+body{margin:0;background:radial-gradient(ellipse at top,#54243b,#180f1b 55%,#09080d);color:#fff0f4;font-family:Georgia,serif;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;background-image:radial-gradient(#fff9 1px,transparent 1px);background-size:42px 42px;opacity:.22;animation:stars 5s ease-in-out infinite alternate}
+@keyframes stars{to{opacity:.5}}@keyframes float{50%{transform:translateY(-16px) rotate(8deg)}}@keyframes appear{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:none}}
+main{width:min(900px,92%);margin:auto;text-align:center;padding:40px 0 80px;position:relative}
+.kicker{font:12px Arial;letter-spacing:4px;color:#f2c98e;text-transform:uppercase;margin-top:30px}
+h1{font-size:clamp(40px,8vw,76px);line-height:1.06;color:#ffe0e9;text-shadow:0 0 24px #ff6999aa;margin:18px 0}
+.sub{font:16px/1.7 Arial;color:#f3d5df;max-width:600px;margin:0 auto 25px}
+.heart{font-size:34px;display:inline-block;animation:float 3s ease-in-out infinite}
+button{border:1px solid #f1c98c;background:linear-gradient(135deg,#a52c58,#572039);color:white;padding:14px 23px;border-radius:30px;font-size:15px;cursor:pointer;margin:8px}
+.frame{max-width:570px;margin:38px auto 15px;padding:10px;border:1px solid #e9c48c;border-radius:20px;background:#ffffff12;box-shadow:0 0 32px #ff709955}
+.frame img{width:100%;display:block;border-radius:13px;max-height:680px;object-fit:contain;background:#100b12}
+.note{font:12px Arial;letter-spacing:3px;color:#f1c98c}
+section{margin:60px auto 0;animation:appear 1s ease both}
+h2{font-size:clamp(28px,5vw,42px);color:#ffd9e5}
+.letter{background:#fff8f0;color:#512d3a;text-align:left;border-radius:18px;padding:clamp(20px,5vw,42px);line-height:1.85;font-size:16px;box-shadow:0 15px 50px #0007}
+.letter p{margin:0 0 17px;white-space:pre-wrap}.letter p:last-child{margin-bottom:0}
+.footer{color:#f2c98e;margin-top:36px;font-size:20px}.hidden{display:none}
+#musicHint{font:12px Arial;color:#e8cbd5}
+</style></head><body>
+<div id="lockscreen">
+ <div class="lock-card">
+  <div style="font-size:42px">🔐❤️</div>
+  <div class="kicker">A little secret for you</div>
+  <h2>Only for Ammu 💌</h2>
+  <p>Enter our secret password to unlock your birthday surprise.</p>
+  <input id="passwordInput" type="password" inputmode="numeric" maxlength="4" placeholder="••••" aria-label="Secret password">
+  <button id="unlockBtn">Unlock my surprise ❤️</button>
+  <div id="errorMsg" role="status"></div>
+ </div>
+</div>
+<main>
+<div class="kicker">A little surprise made with love</div>
+<div class="heart">❤️</div>
+<h1>Happy Birthday,<br>My Dear Ammu</h1>
+<p class="sub">To my precious gem, Nila 💎<br>A special day for someone who means so much.</p>
+<button id="open">Open your surprise 💌</button>
+<button id="music">♫ Play birthday music</button>
+<p id="musicHint">Tap play to hear a little celebratory melody.</p>
+<div class="frame"><img src="assets/our-photo.jpeg" alt="Our special photo"></div>
+<div class="note">OUR MEMORY · OUR STORY · OUR LOVE</div>
+<section id="letterSection" class="hidden">
+<h2>A letter for you 💌</h2>
+<div class="letter"><p>Ammuuuu……</p>
+<p>Happy birthday pa…🎉🎉🎂</p>
+<p>Eppavum happy aa ammu alatha rompa rompa unna miss panran ammuu🥺🥺🥺
+Enakku ellame neethanpa enapa ipdi thappu seithaa 😭😭😭
+Unnoda pillaiya maranthiddiyappa
+Avlo valikkuthu pa
+Unna viddu pokathaan ammu ninaichchan nee illama irukka mudiyathu endu ellam illapa… </p>
+<p>But unna naan ammaa maari paaththukiddanpa🥺 unna viddu poka ninachchan aana nee gilt la alukuratha paakka enakku avlo valikkuthuppa naan illaddi unna yaaru ammaa paaththuppa nampikka illa endu sanda poduranthaan aana manasila vachchikkathapa unmela enakku nampikka irukkupa camara pooddi irukka recording podura ellam sollura share panra ithila irunthe theriyuthu pa nee thappa purinji thirunthidda endu 🥺 aana cama pooddinathu enakku un koodave irukka maari irukku paddu sanda unna avlo rasichchan theriyuma nettu nee lap paaththu padichcha comedy aa irunthichchi avlo avlo radichchan 🥰😍</p>
+<p>Nampikka varanum endu poodda vachcha nee love aa innum kooddiddu irukka unmayave sooniyam vachchidda pola ipdiye iru ammachchi eni naan unnaa avlo paaththu rasichchiddu oruppan aprsm call recording podura ellam enakku unmela nampikkaiya kondu varuthu kuddi unna mannichchi eththuppanpa nerla okva🥰</p>
+<p>Ippo alavaikran endu thappu seiyyatha eni enakkulla avlo pain kuddy nee ipdi seithiddiye endu athaan kovappaduran enna nee alukurathu enakku theriyuthu naan alukurathu unakku theriyala🥺🥺</p>
+<p>Ammaa endu koopda maaddan endu sonnaan ean pa nee apdi oru thappu pannidda aanalum enakku nee ammaathanpa eni unna kooppiduran unnoda birthday kku nee innaikku alave kooda avlo happy aa irukkanum athanaala unna naan ammaanu kooppiduran🥺🥺 eni okva</p>
+<p>Palasa ellam vidu kuddy eni thappu seiyatha yaarodayum pokatha mukkiyama poi pesatha enakku pidichcha maari irupa 🥺</p>
+<p>Naanum eni palasa solli sanda poda maaddan pa life aa happy aa enjoy pannuvam intha murai nerla nirya video photo long rive ellam plam panni irukkan chellam nee phone vera kondu varappora niraya niraya reels photo eduppam okva☺️</p>
+<p>Unna happy aa paaththukkanum endu aasaipa unna rompa pidikkum enakku ippavum nee pokkisam thaan kuddy ennoda gem 💎 thaanpa nee. Nee panna thappa eppo purinjikiddu unmaya solli pesa vanthiyo appave enakku vilangkichchipantheriyama seithidda thirunthiruva endu aana kovamthaanpa husband aa avlo udanji poiddan pa. Unna viddu poka ninaichcha enna camara pooddi innum love aa kooddidda maadu ☺️</p>
+<p>Enakku nirya dream irukku kuddy nerla unna apdi solla mudiyatha alavu paasam kaaddi paaththuppan ovvonda solran kel comedy aa irukkum sirikka kooda sariya</p>
+<p>1. Unakku kaal pidichchi vidanum
+2. Unakku elatha time la naan work leave poddu unakku ellam samachchi tharanum unna oru velaiyum seiyyave vida kaaddan dress thoippan samaippan apram naane ooddi viduvan
+3. Unna ippo thaniya ella idamum pokavenam endu solran aana nerla unnoda relatives apram niraya idam povam naruto paakka ellam poavam sariya unna thookkiddu ellam poavan aakkalukku munnukku epdi irukkum ippo gym vera poran paaran nee road la uppu moodda thookkiddu poi keela poddu viduran
+4.unakku oru sinna varuththamu vara vida maaddan apdi paaththuppan
+5. 30 age kku piraku work poka venam endan ean theriyuma naangka business thodangkubam athumaddum nallaa cash savings pannuvam okva apram business ellam ok cash entha problem illa enda apram semya jolly pannuvam neeyum naanum ippo room kkaye irukkan enduva aana neevenum enda paar unnoda irukkappo pothum sasi indaikku room la iruppam endu solra alavu paaththuppan 😅
+6. Apram unnakku daily surprise pannanum endu aasaippa ring chain dress apdi nirya seiyyanum endu aasai ennoda ammaakkuthaan ethum seiyyelama pochchi ellam seththu unakku seivan paar 
+7. Apram weekly orukka veliya sapda povam naanum pova, nee samaikratha epdi sapdurathu ena😁
+8.unnoda nera irukkekka vaara birthday ellam koduma paduththuvan paar 12 manikku thanni alli kondu vanthu uththi eluppuvan😅 Intha birthday thaan ipdi irukka pora</p>
+<p>Ipdiye sonna nirya list poddu iruppanpa</p>
+<p>Onduthaanma unna avlo love panran unakku ithu naal varaikkum entha poiyum sollela entha thurokamum seiyelapa unna thavira entha ponnayumnthoddathu kooda illa</p>
+<p>Nee seithathu avlo periya thappupa 😭😭😭🥺🥺🥺 husband aa ennoda feeling aa purinjikkapa avlo vlipa ullukkulla avlo love pa epdi veliya solra endu theriyama kovama velikkaaddiddu irukkanpa </p>
+<p>Last chance keddirukkapa eni olungka iruppan endun okpa unna nampuran naan olungka irupa enakku nampikka irukkupa nee eni olungka iruppa endu</p>
+<p>Poi maddum sollathappa enakku kandippa theriya varum 
+Apram intha camara valathaampa unna rompa purinjikiddan nee gilt aakuratha paaththu nampikka vanthichchupa nee eni okva iruppa endu </p>
+<p>Enmelalyum thappu irukkuthaanpa unna lavachchiddu pesiddu poiruvan bad word use pannuvan aana ellam unnoda nallathukkuthaanpa nee purinjikka maaddapa normal aa sonna. Naan sonnathum nee ok endu vidda eanpa sanda ippo paar naan ethukku payanthano antha thapputhaanma nee pannidda sari ellam vidupa past past aave irukkaddum naan kashdappaddalum unna kashdappaduththa maaddan atha solli nee happy aa irukkanum okva ala kooda.</p>
+<p>Many more happy returns of the day chellame ❤️❤️❤️🥰🥰🥰 </p>
+<p>Love you sooo mutchhh😘😘</p>
+<p>Awwwvaaaaaaaaaaaa😘😘😘😘</p>
+<p>Ennoda gem 💎 ennoda ammuuuuuuuuuu ellame nee maddumthaan eppavum😘😘</p>
+<p>Apram enimelum enna emaththiratha kuddy unmela nampikamirukku 
+Eniyum nee thappu panna pora enda ennoda love and naan seththiddatha ninachchikapa 🥺</p>
+<p>Nee seitha thappa unarnthu thirunthi vanthirukkappa athanala unna manasara eththukran pa🥺🥺 eniyum enna emaththirathappa </p>
+<p>Really miss you birthday nallaa enjoy pannu ammachchiiiiiii🥺🥺😘😘</p></div>
+<div class="footer">Many more happy returns, Ammu ❤️</div>
+</section>
+</main>
+<script>
+const lockscreen=document.getElementById('lockscreen');
+const passwordInput=document.getElementById('passwordInput');
+const unlockBtn=document.getElementById('unlockBtn');
+const errorMsg=document.getElementById('errorMsg');
+function unlock(){
+ if(passwordInput.value === '1221'){
+  lockscreen.style.display='none';
+  document.getElementById('open').focus();
+ } else {
+  errorMsg.textContent='That password is not correct. Try again ❤️';
+  passwordInput.value='';
+  passwordInput.focus();
+ }
+}
+unlockBtn.addEventListener('click',unlock);
+passwordInput.addEventListener('keydown',e=>{if(e.key==='Enter')unlock();});
+const openBtn=document.getElementById('open'), sec=document.getElementById('letterSection');
+openBtn.addEventListener('click',()=>{sec.classList.remove('hidden');sec.scrollIntoView({behavior:'smooth'});openBtn.textContent='Your letter is open ❤️';});
+let ctx,playing=false,loop;
+document.getElementById('music').addEventListener('click',async()=>{
+ const b=document.getElementById('music');
+ if(playing){clearInterval(loop);if(ctx)ctx.close();playing=false;b.textContent='♫ Play birthday music';return;}
+ const AC=window.AudioContext||window.webkitAudioContext;if(!AC){document.getElementById('musicHint').textContent='Audio is not supported in this browser.';return;}
+ ctx=new AC();await ctx.resume();playing=true;b.textContent='Ⅱ Pause music';
+ const notes=[523.25,659.25,783.99,659.25,587.33,698.46,880,783.99];
+ let i=0;function note(){const o=ctx.createOscillator(),g=ctx.createGain();o.type='sine';o.frequency.value=notes[i++%notes.length];g.gain.setValueAtTime(.0001,ctx.currentTime);g.gain.exponentialRampToValueAtTime(.075,ctx.currentTime+.04);g.gain.exponentialRampToValueAtTime(.0001,ctx.currentTime+.42);o.connect(g);g.connect(ctx.destination);o.start();o.stop(ctx.currentTime+.45);}
+ note();loop=setInterval(note,470);
+});
+</script></body></html>
